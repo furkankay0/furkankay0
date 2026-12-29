@@ -10,8 +10,8 @@ Ich beschäftige mich mit Java, Python, SQL und modernen Webtechnologien. Neben 
 
 ## Lernprojekte
 
-- **Study Planner (Java):** Aufgabenplanung, Fristen, Statusverwaltung und lokale Datenspeicherung.
-- **Helpdesk Report (Python):** CSV-Datenvalidierung, Ticket-Auswertung und automatisierte Berichte.
+- **[Study Planner (Java)](https://github.com/furkankay0/study-planner-java):** Aufgabenplanung, Fristen, Statusverwaltung und lokale Datenspeicherung.
+- **[Helpdesk Report (Python)](https://github.com/furkankay0/helpdesk-report):** CSV-Datenvalidierung, Ticket-Auswertung und automatisierte Berichte.
 
 Die Lernprojekte wurden mit KI-Unterstützung als Übungs- und Demonstrationsprojekte vorbereitet. Sie sind keine Kunden- oder Produktionssysteme.
 
