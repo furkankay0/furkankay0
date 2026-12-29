@@ -1,16 +1,27 @@
-## Hi there 👋
+# Furkan Kaya
 
-<!--
-**furkankay0/furkankay0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Informatikstudent (B.Sc.) · Universität Bremen · Softwareentwicklung & KI**
 
-Here are some ideas to get you started:
+Ich beschäftige mich mit Java, Python, SQL und modernen Webtechnologien. Neben meinem Studium möchte ich meine Kenntnisse durch praktische Projekte, Softwaretests und den verantwortungsvollen Einsatz künstlicher Intelligenz vertiefen.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Praxisprojekt
+
+**[Akdeniz Kebap](https://akdenizkebap.de/)** – gemeinsam entwickelte und veröffentlichte Website für einen Gastronomiebetrieb. Der Quellcode des Kundenprojekts bleibt privat.
+
+## Lernprojekte
+
+- **Study Planner (Java):** Aufgabenplanung, Fristen, Statusverwaltung und lokale Datenspeicherung.
+- **Helpdesk Report (Python):** CSV-Datenvalidierung, Ticket-Auswertung und automatisierte Berichte.
+
+Die Lernprojekte wurden mit KI-Unterstützung als Übungs- und Demonstrationsprojekte vorbereitet. Sie sind keine Kunden- oder Produktionssysteme.
+
+## Aktuelle Schwerpunkte
+
+- Objektorientierte Programmierung mit Java
+- Python, SQL und Datenbanken
+- Webentwicklung mit React und Next.js
+- Git, Softwaretests und KI-gestützte Entwicklungsworkflows
+
+Ich suche eine IT-Werkstudentenstelle in Bremen oder Umgebung.
+
+[LinkedIn](https://www.linkedin.com/in/furkan-kaya-b4b818441/)
